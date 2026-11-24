@@ -13,13 +13,13 @@
 | bun | 1.4.4 | — | — |
 | ccstatusline | 2.2.19 | — | — |
 | commitizen | 4.19.3 | — | — |
-| delta | 0.20.1 | — | — |
+| delta | 0.21.2 | — | — |
 | direnv | 2.38.2 | — | — |
 | eza | 0.23.5 | — | — |
 | fd | 10.5.2 | — | — |
 | fish | 4.7.1 | — | $XDG_CONFIG_HOME/fish, ~/.config/fish |
-| gh | 2.104.0 | — | — |
-| gh-dash | 4.26.2 | — | — |
+| gh | 2.105.0 | — | — |
+| gh-dash | 4.26.3 | — | — |
 | gnumake | 4.4.1 | — | — |
 | gnutar | 1.35 | — | — |
 | hyperfine | 2.0.0 | — | — |
@@ -38,7 +38,7 @@
 | ripdrag | 0.4.13 | — | — |
 | ripgrep | 15.2.0 | — | — |
 | slack | 4.51.180 | — | — |
-| sofka | 0.37.0 | — | — |
+| sofka | 0.38.0 | — | — |
 | ueberzugpp | 2.9.11 | — | — |
 | unzip | 6.0 | — | — |
 | witr | 0.3.4 | — | — |
@@ -50,10 +50,10 @@
 
 | Name | Version | Log location | Config location |
 |------|---------|--------------|-----------------|
-| kitty | 0.50.0 | — | — |
+| kitty | 0.51.0 | — | — |
 | sioyek | 2.0.0-unstable-2026-11-04 | — | $XDG_CONFIG_HOME/sioyek, ~/.config/sioyek |
 | spotify | 1.2.98.301 | — | — |
-| vscode | 1.144.0 | — | — |
+| vscode | 1.147.0 | — | — |
 
 ### System software
 
@@ -77,7 +77,7 @@
 |------|---------|--------------|-----------------|
 | basedpyright | 1.39.8 | — | — |
 | ruff | 0.17.4 | — | — |
-| uv | 0.13.7 | — | — |
+| uv | 0.13.9 | — | — |
 
 ### Programming tools
 
@@ -95,11 +95,11 @@
 |------|---------|--------------|-----------------|
 | Image-ExifTool | 13.60 | — | — |
 | async-prompt | 1.3.0 | — | — |
-| atuin | 18.24.6 | — | — |
+| atuin | 18.24.8 | — | — |
 | az-with-ssh-extension | unknown | — | — |
 | bash-interactive | 5.3p9 | — | — |
 | bass | 1.0-unstable-2023-12-17 | — | — |
-| claude-code | 2.1.326 | — | — |
+| claude-code | 2.1.331 | — | — |
 | darwin-option | unknown | — | — |
 | darwin-rebuild | unknown | — | — |
 | darwin-uninstaller | unknown | — | — |

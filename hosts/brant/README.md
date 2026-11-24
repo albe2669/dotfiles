@@ -14,13 +14,13 @@
 | ccstatusline | 2.2.19 | — | — |
 | ccusage | 20.0.45 | — | — |
 | commitizen | 4.19.3 | — | — |
-| delta | 0.20.1 | — | — |
+| delta | 0.21.2 | — | — |
 | direnv | 2.38.2 | — | — |
 | eza | 0.23.5 | — | — |
 | fd | 10.5.2 | — | — |
 | fish | 4.7.1 | — | $XDG_CONFIG_HOME/fish, ~/.config/fish |
-| gh | 2.104.0 | — | — |
-| gh-dash | 4.26.2 | — | — |
+| gh | 2.105.0 | — | — |
+| gh-dash | 4.26.3 | — | — |
 | gnumake | 4.4.1 | — | — |
 | gnutar | 1.35 | — | — |
 | herdr | 0.9.5 | — | — |
@@ -35,7 +35,7 @@
 | lazygit | 0.66.3 | — | $XDG_CONFIG_HOME/lazygit, ~/.config/lazygit |
 | mediainfo | 26.10 | — | — |
 | nix-output-monitor | 2.2.0 | — | — |
-| openspec | 2.1.0 | — | — |
+| openspec | 2.1.1 | — | — |
 | openspecui | 17.0.0 | — | — |
 | poppler-utils | 26.11.0 | — | — |
 | pre-commit | 4.7.0 | — | — |
@@ -45,7 +45,7 @@
 | ripgrep | 15.2.0 | — | — |
 | rtk | 1.2.0 | — | — |
 | slack | 4.51.180 | — | — |
-| sofka | 0.37.0 | — | — |
+| sofka | 0.38.0 | — | — |
 | ueberzugpp | 2.9.11 | — | — |
 | unzip | 6.0 | — | — |
 | witr | 0.3.4 | — | — |
@@ -57,7 +57,7 @@
 | Name | Version | Log location | Config location |
 |------|---------|--------------|-----------------|
 | cliamp | 2.4.0 | — | — |
-| kitty | 0.50.0 | — | — |
+| kitty | 0.51.0 | — | — |
 | spotify | 1.2.98.301 | — | — |
 
 ### System software
@@ -91,7 +91,7 @@
 | go | 1.27.3 | — | — |
 | golangci-lint | 2.14.0 | — | — |
 | gopls | 0.24.0 | — | — |
-| kache | 2.1.1 | — | — |
+| kache | 2.3.0 | — | — |
 | kotlin | 2.4.21 | — | — |
 | kotlin-lsp | 271.2085.0 | — | — |
 | ktlint | 1.8.0 | — | — |
@@ -100,11 +100,11 @@
 | nil | 2026-07-23 | — | — |
 | nixd | 2.9.4 | — | — |
 | ruff | 0.17.4 | — | — |
-| rust-analyzer | 2026-11-02 | — | — |
+| rust-analyzer | 2026-11-16 | — | — |
 | rustc | 1.99.1 | — | — |
 | rustfmt | 1.99.1 | — | — |
 | tree-sitter | 0.27.1 | — | — |
-| uv | 0.13.7 | — | — |
+| uv | 0.13.9 | — | — |
 
 ### Programming tools
 
@@ -122,12 +122,12 @@
 |------|---------|--------------|-----------------|
 | Image-ExifTool | 13.60 | — | — |
 | async-prompt | 1.3.0 | — | — |
-| atuin | 18.24.6 | — | — |
+| atuin | 18.24.8 | — | — |
 | az-with-ssh-extension | unknown | — | — |
 | bash-interactive | 5.3p9 | — | — |
 | bass | 1.0-unstable-2023-12-17 | — | — |
-| claude-code | 2.1.326 | — | — |
-| codegraph | 1.6.2 | — | — |
+| claude-code | 2.1.331 | — | — |
+| codegraph | 1.6.4 | — | — |
 | darwin-option | unknown | — | — |
 | darwin-rebuild | unknown | — | — |
 | darwin-uninstaller | unknown | — | — |
@@ -148,7 +148,7 @@
 | nixvim | unknown | — | — |
 | nodejs | 22.23.5 | — | — |
 | omp-wrapped | unknown | — | — |
-| opencode2 | 2.3.0 | — | — |
+| opencode2 | 2.4.1 | — | — |
 | pftui | unknown | — | — |
 | pkg-config-wrapper | 0.29.2 | — | — |
 | pnpm | 12.9.0 | — | — |
