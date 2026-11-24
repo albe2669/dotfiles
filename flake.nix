@@ -82,6 +82,7 @@
 
     nix-jetbrains-plugins = {
       url = "github:nix-community/nix-jetbrains-plugins";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
 
     spicetify-nix = {
@@ -153,7 +154,10 @@
       flake = false;
     };
 
-    nixvim.url = "github:nix-community/nixvim";
+    nixvim = {
+      url = "github:nix-community/nixvim";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
 
     omniwm = {
       # `programs.omniwm` HM module, package overlay, settings helpers

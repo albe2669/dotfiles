@@ -24,6 +24,9 @@ fmt:
 update:
 	nix --extra-experimental-features "nix-command flakes" flake update --option access-token "github.com=$$(gh auth token)"
 
+update-pkgs:
+	nix --extra-experimental-features "nix-command flakes" flake update nixpkgs nixpkgs-unstable --option access-token "github.com=$$(gh auth token)"
+
 build:
 ifeq ($(os),Darwin)
 	sudo darwin-rebuild build --show-trace --flake .#$(host) $(nom_pipe)
@@ -46,13 +49,13 @@ upgrade: update rebuild
 vm:
 	rm -rf result
 	rm -f $(host).qcow2
-	nix --extra-experimental-features "nix-command flakes" build --show-trace --option eval-cache false .#$(host).vm $(nom_pipe)
+	nix --extra-experimental-features "nix-command flakes" build --show-trace .#$(host).vm $(nom_pipe)
 
 iso:
-	nix --extra-experimental-features "nix-command flakes" build --show-trace --option eval-cache false .#$(host).install-iso $(nom_pipe)
+	nix --extra-experimental-features "nix-command flakes" build --show-trace .#$(host).install-iso $(nom_pipe)
 
 installer:
-	nix --extra-experimental-features "nix-command flakes" build --show-trace --option eval-cache false .#installers.x86_64-linux.$(host) $(nom_pipe)
+	nix --extra-experimental-features "nix-command flakes" build --show-trace .#installers.x86_64-linux.$(host) $(nom_pipe)
 
 hms:
 	NIXPKGS_ALLOW_UNFREE=1 home-manager switch -b backup --extra-experimental-features "nix-command flakes repl-flake" --show-trace --impure --flake .#$(host)
