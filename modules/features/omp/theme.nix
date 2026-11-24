@@ -107,6 +107,8 @@ in {
       thinkingHigh = "orange";
       thinkingXhigh = "red";
       bashMode = "orange";
+      btwMode = "aqua";
+
       pythonMode = "yellow";
 
       # --- Status line segment colors (13) ---

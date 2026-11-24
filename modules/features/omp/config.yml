@@ -25,6 +25,7 @@ ask:
   notify: "on"
 theme:
   dark: everforest
+  light: everforest
 symbolPreset: nerd
 statusLine:
   preset: default
