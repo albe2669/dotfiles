@@ -8,7 +8,6 @@ _: {
     "pkg-config"
     "opentofu"
     "devenv"
-    "tabularis"
   ];
 
   homeManager = {
@@ -22,7 +21,6 @@ _: {
       openssl
       pkg-config
       pkgs-unstable.devenv
-      pkgs-unstable.tabularis
     ];
 
     opts = {

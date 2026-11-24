@@ -114,7 +114,6 @@
 | just | 1.59.0 | — | — |
 | lefthook | 2.2.2 | — | — |
 | openssl | 3.5.9 | — | — |
-| tabularis | 0.30.0 | — | — |
 
 ### Uncategorised
 
