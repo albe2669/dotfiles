@@ -7,7 +7,14 @@
     lib,
     pkgs,
     ...
-  }: {
+  }: let
+    # kitty is adhoc-signed, so TCC binds its grants to a cdhash that changes
+    # every rebuild. stabilizeApp re-signs it under a stable identifier.
+    kitty =
+      if config ? lib.appIdentity.stabilizeApp
+      then config.lib.appIdentity.stabilizeApp pkgs.kitty
+      else pkgs.kitty;
+  in {
     stylix.targets.kitty = {
       enable = true;
       colors.enable = true;
@@ -17,6 +24,7 @@
 
     programs.kitty = {
       enable = true;
+      package = lib.mkIf config.opts.variables.isDarwin (lib.mkDefault kitty);
 
       font = {
         inherit (config.stylix.fonts.sansSerif) name package;

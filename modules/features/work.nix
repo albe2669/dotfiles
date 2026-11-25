@@ -6,17 +6,24 @@
     "bruno-cli"
     "slack"
   ];
-
   homeManager = {
-    pkgs-unstable,
-    pkgs,
+    config,
     lib,
+    pkgs,
+    pkgs-unstable,
     ...
-  }: {
-    home.packages = with pkgs-unstable; [
+  }: let
+    # Bruno is adhoc-signed, so TCC binds its grants to a cdhash that changes
+    # every rebuild. stabilizeApp re-signs it under a stable identifier.
+    bruno =
+      if config ? lib.appIdentity.stabilizeApp
+      then config.lib.appIdentity.stabilizeApp pkgs-unstable.bruno
+      else pkgs-unstable.bruno;
+  in {
+    home.packages = [
       bruno
-      bruno-cli
-      slack
+      pkgs-unstable.bruno-cli
+      pkgs-unstable.slack
     ];
 
     programs.fish.interactiveShellInit = ''

@@ -8,7 +8,6 @@
 | bat | 0.26.1 | — | — |
 | bfg-repo-cleaner | 1.15.0 | — | — |
 | bottom | 0.15.0 | — | — |
-| bruno | 4.3.0 | — | — |
 | bruno-cli | 4.3.0 | — | — |
 | bun | 1.4.4 | — | — |
 | ccstatusline | 2.2.19 | — | — |
@@ -57,7 +56,6 @@
 | Name | Version | Log location | Config location |
 |------|---------|--------------|-----------------|
 | cliamp | 2.4.0 | — | — |
-| kitty | 0.51.0 | — | — |
 | spotify | 1.2.98.301 | — | — |
 
 ### System software
@@ -125,6 +123,7 @@
 | az-with-ssh-extension | unknown | — | — |
 | bash-interactive | 5.3p9 | — | — |
 | bass | 1.0-unstable-2023-12-17 | — | — |
+| bruno-stable-identity | 4.3.0 | — | — |
 | claude-code | 2.1.331 | — | — |
 | codegraph | 1.6.4 | — | — |
 | darwin-option | unknown | — | — |
@@ -133,11 +132,12 @@
 | darwin-version | unknown | — | — |
 | fzf | 0.75.0 | — | — |
 | git-lfs | 3.8.1 | — | — |
-| goland-with-plugins | 2026.2.4 | — | — |
+| goland-with-plugins-stable-identity | 2026.2.4 | — | — |
 | herdr-worktree-pick | unknown | — | — |
 | hm-session-vars.fish | unknown | — | — |
 | hm-session-vars.sh | unknown | — | — |
 | home-configuration-reference-manpage | unknown | — | — |
+| kitty-stable-identity | 0.51.0 | — | — |
 | lix | 2.94.3 | — | — |
 | luarocks | 3.13.0-1 | — | — |
 | nerd-fonts-iosevka | 3.4.0+33.2.1 | — | — |

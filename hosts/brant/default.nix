@@ -7,7 +7,7 @@
     # Configuration
     self.modules.combined.darwin-core
     self.modules.combined.shell
-    self.modules.combined.mac-app-util
+    self.modules.combined.mac-app-identity
     self.modules.combined.docker
     self.modules.combined.orbstack
     self.modules.combined.xdg

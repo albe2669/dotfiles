@@ -662,9 +662,7 @@
       let
         zenConfigDir = "${config.home.homeDirectory}/Library/Application Support/Zen";
         installsFile = "${zenConfigDir}/installs.ini";
-        # The signed .app is installed by home-manager into ~/Applications/Home Manager Apps/
-        # and a trampoline is created in ~/Applications/Home Manager Trampolines/.
-        # Re-registering both keeps LaunchServices and TCC in sync after updates.
+        # The signed .app is installed by home-manager into ~/Applications/Home Manager Apps/.
         lsregister = "/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/LaunchServices.framework/Versions/A/Support/lsregister";
       in {
         zenCleanupInstallsIni = lib.hm.dag.entryAfter ["writeBoundary" "zen-browser-${profileName}"] ''
@@ -684,14 +682,11 @@
           fi
         '';
 
-        zenRegisterLaunchServices = lib.hm.dag.entryAfter ["writeBoundary" "trampolineApps"] ''
-          for app in \
-            "$HOME/Applications/Home Manager Apps/Zen Browser (Twilight).app" \
-            "$HOME/Applications/Home Manager Trampolines/Zen Browser (Twilight).app"; do
-            if [ -d "$app" ]; then
-              ${lsregister} -f "$app" 2>/dev/null || true
-            fi
-          done
+        zenRegisterLaunchServices = lib.hm.dag.entryAfter ["writeBoundary"] ''
+          app="$HOME/Applications/Home Manager Apps/Zen Browser (Twilight).app"
+          if [ -d "$app" ]; then
+            ${lsregister} -f "$app" 2>/dev/null || true
+          fi
           $VERBOSE_ECHO "zen: Re-registered Zen Browser with LaunchServices"
         '';
       }

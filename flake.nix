@@ -101,10 +101,9 @@
       inputs.elephant.follows = "elephant";
     };
 
-    mac-app-util = {
-      url = "github:hraban/mac-app-util";
-      # NOTE: do NOT make nixpkgs follow ours. mac-app-util builds itself via
-      # cl-nix-lite, and its Common Lisp deps break everything
+    nix-mac-app-identity = {
+      url = "github:natsukium/nix-mac-app-identity";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
 
     git-widget = {
