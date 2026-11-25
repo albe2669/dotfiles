@@ -195,19 +195,21 @@
         pkgs,
         system,
         ...
-      }: {
+      }: let
+        formatter = pkgs.alejandra;
+      in {
         _module.args.pkgs = import inputs.nixpkgs-unstable {
-          inherit system;
+          inherit system formatter;
 
           # Necessary for installing paid or non-free software
           config.allowUnfree = true;
         };
 
-        formatter = pkgs.alejandra;
         packages = import ./pkgs {inherit pkgs;};
         pre-commit.settings.hooks = {
           alejandra = {
             enable = true;
+            package = formatter;
           };
           statix = {
             enable = true;
