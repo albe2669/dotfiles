@@ -6,6 +6,7 @@
     inputs,
     lib,
     config,
+    pkgs,
     ...
   }: let
     inherit (inputs.omniwm.lib) hotkeys colors workspaces;
@@ -16,6 +17,7 @@
       (lib.importTOML "${inputs.omniwm}/settings-defaults.toml").hotkeys) (_: "Unassigned");
 
     theme = config.opts.theme.colors;
+    toml = pkgs.formats.toml {};
   in {
     imports = [inputs.omniwm.homeManagerModules.default];
 
@@ -152,6 +154,39 @@
             "toggleWorkspaceLayout" = "Option+Slash";
           }
         );
+      };
+    };
+    # OmniWM never writes shell.toml, so a store symlink is safe.
+    xdg.configFile."omniwm/shell/shell.toml".source = toml.generate "omniwm-shell" {
+      profiles.default = {
+        center = [
+          "workspaces"
+          "privacy"
+        ];
+        leading = [
+          "apple-menu"
+          "app-menu"
+          "omniwm"
+          "scratchpads"
+        ];
+        trailing = [
+          "media"
+          "volume"
+          "notifications"
+          "wifi"
+          "battery-details"
+          "control-center"
+          "system-stats"
+          "clock"
+        ];
+
+        workspaceBar = {
+          fullWidthNotchMode = "leftOfNotch";
+          showAccentHighlights = true;
+          showItemBackgrounds = false;
+          solidBlackBackground = false;
+          transparentBackground = true;
+        };
       };
     };
   };
