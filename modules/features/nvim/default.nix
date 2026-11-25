@@ -29,6 +29,8 @@
       defaultEditor = true;
       vimdiffAlias = true;
 
+      # Deliberate override of nixvim's pinned nixpkgs; also stops the follows warning
+      nixpkgs.source = pkgs-unstable.path;
       nixpkgs.config.allowUnfree = true;
 
       # Collect editor config (LSP servers, grammars) from language features
@@ -125,7 +127,10 @@
         vimtex = {
           enable = true;
           settings = {
-            view_method = "zathura";
+            view_method =
+              if config.opts.variables.isDarwin
+              then "general"
+              else "zathura";
             compiler_method = "latexmk";
           };
         };
