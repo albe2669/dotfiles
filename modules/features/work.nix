@@ -19,9 +19,15 @@
       if config ? lib.appIdentity.stabilizeApp
       then config.lib.appIdentity.stabilizeApp pkgs-unstable.bruno
       else pkgs-unstable.bruno;
+
+    linear =
+      if config ? lib.appIdentity.stabilizeApp
+      then config.lib.appIdentity.stabilizeApp pkgs-unstable.linear
+      else pkgs-unstable.linear;
   in {
     home.packages = [
       bruno
+      linear
       pkgs-unstable.bruno-cli
       pkgs-unstable.slack
     ];

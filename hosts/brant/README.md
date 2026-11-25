@@ -138,6 +138,7 @@
 | hm-session-vars.sh | unknown | — | — |
 | home-configuration-reference-manpage | unknown | — | — |
 | kitty-stable-identity | 0.51.0 | — | — |
+| linear-stable-identity | 1.32.8 | — | — |
 | lix | 2.94.3 | — | — |
 | luarocks | 3.13.0-1 | — | — |
 | nerd-fonts-iosevka | 3.4.0+33.2.1 | — | — |
