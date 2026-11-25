@@ -14,7 +14,7 @@ trap 'rm -f "$tmp" "$err" "$err_fifo"' EXIT
 # tee copies it to the terminal while keeping a capture for the fallback.
 tee "$err" < "$err_fifo" >&2 &
 tee_pid=$!
-"$wt_bin" switch --branches --remotes --no-cd \
+"$wt_bin" switch --branches --remotes --prs --no-cd \
   -x sh -- -c 'printf %s "$1" > "$2"' sh '{{ worktree_path }}' "$tmp" 2> "$err_fifo" || true
 wait "$tee_pid"
 
@@ -30,5 +30,11 @@ repo=$("$HERDR_BIN_PATH" worktree list --workspace "$HERDR_ACTIVE_WORKSPACE_ID" 
   | jq -r '.result.source.repo_root')
 
 if [ -n "$repo" ] && [ "$repo" != "null" ]; then
-  "$HERDR_BIN_PATH" worktree open --cwd "$repo" --path "$(cat "$tmp")" --focus --trust-repository
+  result=$("$HERDR_BIN_PATH" worktree open --cwd "$repo" --path "$(cat "$tmp")" --focus --trust-repository)
+  if [ "$(echo "$result" | jq -r '.result.already_open')" = "false" ]; then
+    pane_id=$(echo "$result" | jq -r '.result.root_pane.pane_id')
+    "$HERDR_BIN_PATH" pane run "$pane_id" "nvim"
+    pane_id=$(echo "$("$HERDR_BIN_PATH" pane split "$pane_id" --direction right)" | jq -r '.result.pane.pane_id')
+    "$HERDR_BIN_PATH" pane run "$pane_id" "omp"
+  fi
 fi
