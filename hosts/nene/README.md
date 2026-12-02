@@ -5,19 +5,19 @@
 | Name | Version | Log location | Config location |
 |------|---------|--------------|-----------------|
 | bandwhich | 0.23.1 | — | — |
-| bat | 0.26.1 | — | — |
+| bat | 0.27.0 | — | — |
 | bfg-repo-cleaner | 1.15.0 | — | — |
 | bottom | 0.15.0 | — | — |
-| bruno-cli | 4.3.0 | — | — |
+| bruno-cli | 4.4.0 | — | — |
 | bun | 1.4.4 | — | — |
 | ccstatusline | 2.2.19 | — | — |
-| commitizen | 4.19.3 | — | — |
-| delta | 0.21.2 | — | — |
+| commitizen | 4.19.4 | — | — |
+| delta | 0.23.0 | — | — |
 | direnv | 2.38.2 | — | — |
 | eza | 0.23.5 | — | — |
 | fd | 10.5.2 | — | — |
 | fish | 4.7.1 | — | $XDG_CONFIG_HOME/fish, ~/.config/fish |
-| gh | 2.105.0 | — | — |
+| gh | 2.106.0 | — | — |
 | gh-dash | 4.26.3 | — | — |
 | gnumake | 4.4.1 | — | — |
 | gnutar | 1.35 | — | — |
@@ -35,13 +35,13 @@
 | pre-commit | 4.7.0 | — | — |
 | procs | 0.14.12 | — | — |
 | ripdrag | 0.4.13 | — | — |
-| ripgrep | 15.2.0 | — | — |
-| slack | 4.51.180 | — | — |
-| sofka | 0.38.0 | — | — |
+| ripgrep | 16.0.0 | — | — |
+| slack | 4.53.287 | — | — |
+| sofka | 0.41.0 | — | — |
 | ueberzugpp | 2.9.11 | — | — |
 | unzip | 6.0 | — | — |
 | witr | 0.3.4 | — | — |
-| wtfutil | 0.51.0 | — | — |
+| wtfutil | 0.51.1 | — | — |
 | zellij | 0.46.0 | — | — |
 | zoxide | 0.10.0 | — | — |
 
@@ -51,7 +51,7 @@
 |------|---------|--------------|-----------------|
 | sioyek | 2.0.0-unstable-2026-11-04 | — | $XDG_CONFIG_HOME/sioyek, ~/.config/sioyek |
 | spotify | 1.2.98.301 | — | — |
-| vscode | 1.147.0 | — | — |
+| vscode | 1.148.0 | — | — |
 
 ### System software
 
@@ -73,9 +73,9 @@
 
 | Name | Version | Log location | Config location |
 |------|---------|--------------|-----------------|
-| basedpyright | 1.39.8 | — | — |
+| basedpyright | 1.40.2 | — | — |
 | ruff | 0.17.4 | — | — |
-| uv | 0.13.9 | — | — |
+| uv | 0.13.10 | — | — |
 
 ### Programming tools
 
@@ -83,7 +83,7 @@
 |------|---------|--------------|-----------------|
 | devenv | 2.4.0 | — | — |
 | just | 1.59.0 | — | — |
-| lefthook | 2.2.2 | — | — |
+| lefthook | 2.2.3 | — | — |
 | openssl | 3.5.9 | — | — |
 
 ### Uncategorised
@@ -96,19 +96,19 @@
 | az-with-ssh-extension | unknown | — | — |
 | bash-interactive | 5.3p9 | — | — |
 | bass | 1.0-unstable-2023-12-17 | — | — |
-| bruno-stable-identity | 4.3.0 | — | — |
-| claude-code | 2.1.331 | — | — |
+| bruno-stable-identity | 4.4.0 | — | — |
+| claude-code | 2.1.334 | — | — |
 | darwin-option | unknown | — | — |
 | darwin-rebuild | unknown | — | — |
 | darwin-uninstaller | unknown | — | — |
 | darwin-version | unknown | — | — |
 | fzf | 0.75.0 | — | — |
 | git-lfs | 3.8.1 | — | — |
-| goland-with-plugins-stable-identity | 2026.2.4 | — | — |
+| goland-with-plugins-stable-identity | 2026.3.0.1 | — | — |
 | hm-session-vars.fish | unknown | — | — |
 | hm-session-vars.sh | unknown | — | — |
 | home-configuration-reference-manpage | unknown | — | — |
-| kitty-stable-identity | 0.51.0 | — | — |
+| kitty-stable-identity | 0.51.1 | — | — |
 | linear-stable-identity | 1.32.8 | — | — |
 | lix | 2.94.3 | — | — |
 | nerd-fonts-iosevka | 3.4.0+33.2.1 | — | — |

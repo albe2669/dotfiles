@@ -5,20 +5,20 @@
 | Name | Version | Log location | Config location |
 |------|---------|--------------|-----------------|
 | bandwhich | 0.23.1 | — | — |
-| bat | 0.26.1 | — | — |
+| bat | 0.27.0 | — | — |
 | bfg-repo-cleaner | 1.15.0 | — | — |
 | bottom | 0.15.0 | — | — |
-| bruno-cli | 4.3.0 | — | — |
+| bruno-cli | 4.4.0 | — | — |
 | bun | 1.4.4 | — | — |
 | ccstatusline | 2.2.19 | — | — |
 | ccusage | 20.0.45 | — | — |
-| commitizen | 4.19.3 | — | — |
-| delta | 0.21.2 | — | — |
+| commitizen | 4.19.4 | — | — |
+| delta | 0.23.0 | — | — |
 | direnv | 2.38.2 | — | — |
 | eza | 0.23.5 | — | — |
 | fd | 10.5.2 | — | — |
 | fish | 4.7.1 | — | $XDG_CONFIG_HOME/fish, ~/.config/fish |
-| gh | 2.105.0 | — | — |
+| gh | 2.106.0 | — | — |
 | gh-dash | 4.26.3 | — | — |
 | gnumake | 4.4.1 | — | — |
 | gnutar | 1.35 | — | — |
@@ -34,17 +34,17 @@
 | lazygit | 0.66.3 | — | $XDG_CONFIG_HOME/lazygit, ~/.config/lazygit |
 | mediainfo | 26.10 | — | — |
 | nix-output-monitor | 2.2.0 | — | — |
-| openspec | 2.1.1 | — | — |
+| openspec | 2.2.0 | — | — |
 | openspecui | 17.0.0 | — | — |
 | poppler-utils | 26.11.0 | — | — |
 | pre-commit | 4.7.0 | — | — |
 | preflight | unknown | — | $XDG_CONFIG_HOME/raycast/extensions/preflight, ~/.config/raycast/extensions/preflight |
 | procs | 0.14.12 | — | — |
 | ripdrag | 0.4.13 | — | — |
-| ripgrep | 15.2.0 | — | — |
-| rtk | 1.2.0 | — | — |
-| slack | 4.51.180 | — | — |
-| sofka | 0.38.0 | — | — |
+| ripgrep | 16.0.0 | — | — |
+| rtk | 1.2.1 | — | — |
+| slack | 4.53.287 | — | — |
+| sofka | 0.41.0 | — | — |
 | ueberzugpp | 2.9.11 | — | — |
 | unzip | 6.0 | — | — |
 | witr | 0.3.4 | — | — |
@@ -81,15 +81,15 @@
 |------|---------|--------------|-----------------|
 | aoc-cli | 0.12.0 | — | — |
 | apple-sdk | 14.4 | — | — |
-| basedpyright | 1.39.8 | — | — |
+| basedpyright | 1.40.2 | — | — |
 | cargo | 1.99.1 | — | — |
 | clippy | 1.99.1 | — | — |
 | delve | 1.27.2 | — | — |
 | gdb | 17.2 | — | — |
-| go | 1.27.3 | — | — |
+| go | 1.27.4 | — | — |
 | golangci-lint | 2.14.0 | — | — |
 | gopls | 0.24.0 | — | — |
-| kache | 2.3.0 | — | — |
+| kache | 2.4.0 | — | — |
 | kotlin | 2.4.21 | — | — |
 | kotlin-lsp | 271.2085.0 | — | — |
 | ktlint | 1.8.0 | — | — |
@@ -98,13 +98,13 @@
 | nil | 2026-07-23 | — | — |
 | nixd | 2.9.4 | — | — |
 | odin | dev-2026-11a | — | — |
-| ols | dev-2026-10 | — | — |
+| ols | dev-2026-11 | — | — |
 | ruff | 0.17.4 | — | — |
-| rust-analyzer | 2026-11-16 | — | — |
+| rust-analyzer | 2026-11-23 | — | — |
 | rustc | 1.99.1 | — | — |
 | rustfmt | 1.99.1 | — | — |
 | tree-sitter | 0.27.1 | — | — |
-| uv | 0.13.9 | — | — |
+| uv | 0.13.10 | — | — |
 
 ### Programming tools
 
@@ -112,7 +112,7 @@
 |------|---------|--------------|-----------------|
 | devenv | 2.4.0 | — | — |
 | just | 1.59.0 | — | — |
-| lefthook | 2.2.2 | — | — |
+| lefthook | 2.2.3 | — | — |
 | openssl | 3.5.9 | — | — |
 
 ### Uncategorised
@@ -125,21 +125,21 @@
 | az-with-ssh-extension | unknown | — | — |
 | bash-interactive | 5.3p9 | — | — |
 | bass | 1.0-unstable-2023-12-17 | — | — |
-| bruno-stable-identity | 4.3.0 | — | — |
-| claude-code | 2.1.331 | — | — |
-| codegraph | 1.6.4 | — | — |
+| bruno-stable-identity | 4.4.0 | — | — |
+| claude-code | 2.1.334 | — | — |
+| codegraph | 1.6.7 | — | — |
 | darwin-option | unknown | — | — |
 | darwin-rebuild | unknown | — | — |
 | darwin-uninstaller | unknown | — | — |
 | darwin-version | unknown | — | — |
 | fzf | 0.75.0 | — | — |
 | git-lfs | 3.8.1 | — | — |
-| goland-with-plugins-stable-identity | 2026.2.4 | — | — |
+| goland-with-plugins-stable-identity | 2026.3.0.1 | — | — |
 | herdr-worktree-pick | unknown | — | — |
 | hm-session-vars.fish | unknown | — | — |
 | hm-session-vars.sh | unknown | — | — |
 | home-configuration-reference-manpage | unknown | — | — |
-| kitty-stable-identity | 0.51.0 | — | — |
+| kitty-stable-identity | 0.51.1 | — | — |
 | linear-stable-identity | 1.32.8 | — | — |
 | lix | 2.94.3 | — | — |
 | luarocks | 3.13.0-1 | — | — |
@@ -150,7 +150,7 @@
 | nixvim | unknown | — | — |
 | nodejs | 22.23.5 | — | — |
 | omp-wrapped | unknown | — | — |
-| opencode2 | 2.4.1 | — | — |
+| opencode2 | 2.4.3 | — | — |
 | pftui | unknown | — | — |
 | pkg-config-wrapper | 0.29.2 | — | — |
 | pnpm | 12.9.0 | — | — |
@@ -160,7 +160,7 @@
 | tailwindcss-language-server | 0.16.0 | — | — |
 | texinfo-interactive | 7.2 | — | — |
 | virtualenv | 21.14.12 | — | — |
-| worktrunk | 0.81.0 | — | — |
+| worktrunk | 0.83.0 | — | — |
 | yazi | 26.9.1 | — | — |
-| zen-twilight-bin-unwrapped | 1.25t | — | — |
+| zen-twilight-bin-unwrapped | 1.26t | — | — |
 | zsh | 5.9.1 | — | — |
