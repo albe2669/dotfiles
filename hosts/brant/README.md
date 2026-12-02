@@ -97,6 +97,8 @@
 | lua-language-server | 3.19.2 | — | — |
 | nil | 2026-07-23 | — | — |
 | nixd | 2.9.4 | — | — |
+| odin | dev-2026-11a | — | — |
+| ols | dev-2026-10 | — | — |
 | ruff | 0.17.4 | — | — |
 | rust-analyzer | 2026-11-16 | — | — |
 | rustc | 1.99.1 | — | — |

@@ -61,6 +61,7 @@
     self.modules.combined.kiln
     self.modules.combined.kotlin
     self.modules.combined.advent-of-code
+    self.modules.combined.odin
   ];
 
   system.keyboard = {
