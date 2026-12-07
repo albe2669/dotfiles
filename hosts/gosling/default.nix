@@ -20,7 +20,6 @@ in {
     self.modules.combined.touchpad
     self.modules.combined.bluetooth
     self.modules.combined.qemu
-    # self.modules.combined.tailscale
     self.modules.combined.wireless
 
     # Home-only features

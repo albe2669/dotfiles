@@ -36,7 +36,6 @@ in {
     self.modules.combined.zathura
     self.modules.combined.programming-tools
     self.modules.combined.python3
-    #self.modules.combined.anytype
     self.modules.combined.direnv
     self.modules.combined.gcloud
     self.modules.combined.libreoffice
@@ -49,7 +48,6 @@ in {
     self.modules.combined.utils
     self.modules.combined.vscode
     self.modules.combined.walker
-    # self.modules.combined.work
     self.modules.combined.zen
     self.modules.combined.yazi
     self.modules.combined.spotify
