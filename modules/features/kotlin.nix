@@ -1,11 +1,6 @@
 {
   category = "Programming languages";
   name = "kotlin";
-  software = [
-    "kotlin"
-    "kotlin-lsp"
-    "ktlint"
-  ];
 
   homeManager = {
     self,

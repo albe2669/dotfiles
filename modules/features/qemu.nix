@@ -1,16 +1,6 @@
 {
   category = "System software";
   name = "qemu";
-  software = [
-    "virt-manager"
-    "virt-viewer"
-    "spice"
-    "spice-gtk"
-    "spice-protocol"
-    "virtio-win"
-    "win-spice"
-    "adwaita-icon-theme"
-  ];
 
   nixos = {
     username,

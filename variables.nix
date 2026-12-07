@@ -103,6 +103,12 @@ in {
         description = "nix-darwin state version";
       };
     };
+    software = mkOption {
+      type = types.attrsOf (types.listOf types.str);
+      default = {};
+      description = "Package name to candidate categories, recorded from feature modules";
+    };
+
     tsGrammars = mkOption {
       type = types.listOf types.package;
       default = [];

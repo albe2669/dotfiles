@@ -1,10 +1,6 @@
 {
   category = "Programming languages";
   name = "odin";
-  software = [
-    "odin"
-    "ols"
-  ];
 
   homeManager = {pkgs-unstable, ...}: {
     home.packages = with pkgs-unstable; [

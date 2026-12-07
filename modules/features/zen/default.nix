@@ -1,7 +1,6 @@
 {
   category = "Software";
   name = "zen";
-  software = ["zen-browser"];
 
   homeManager = {
     inputs,

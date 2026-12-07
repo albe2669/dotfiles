@@ -75,11 +75,18 @@
     then "journalctl -u ${name}"
     else "—";
 
-  resolveCategory = name: let
-    declared = self.software.${name} or null;
-  in
-    if declared != null
-    then declared
+  # Categories recorded at evaluation time by the feature wrappers in
+  # modules/default.nix (OS and home-manager scopes). Static per-feature
+  # `software` strings stay as fallback for packages a feature adds
+  # indirectly; first recorded candidate wins.
+  softwareCategories =
+    (config.opts.software or {})
+    // (homeConfig.opts.software or {})
+    // builtins.mapAttrs (_: v: [v]) self.software;
+
+  resolveCategory = name:
+    if softwareCategories ? ${name}
+    then builtins.head softwareCategories.${name}
     else "Uncategorised";
 
   allPackages = builtins.attrValues (

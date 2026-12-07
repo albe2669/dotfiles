@@ -1,11 +1,6 @@
 {
   category = "Programming languages";
   name = "java";
-  software = [
-    "jdk17"
-    "jdt-language-server"
-    "google-java-format"
-  ];
 
   homeManager = {
     pkgs,

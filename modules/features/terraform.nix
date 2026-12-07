@@ -1,12 +1,6 @@
 {
   category = "Programming languages";
   name = "terraform";
-  software = [
-    "terraform-ls"
-    "tflint"
-    "opentofu"
-    "terraform"
-  ];
 
   homeManager = {
     pkgs,

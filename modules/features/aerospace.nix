@@ -1,7 +1,6 @@
 {
   category = "System software";
   name = "aerospace";
-  software = ["tinycast"];
 
   darwin = {lib, ...}: {
     system.defaults = {

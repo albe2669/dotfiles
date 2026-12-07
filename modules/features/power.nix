@@ -1,7 +1,6 @@
 {
   category = "System software";
   name = "power";
-  software = ["powertop"];
 
   nixos = {
     pkgs,

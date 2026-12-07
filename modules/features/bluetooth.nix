@@ -1,7 +1,6 @@
 {
   category = "System software";
   name = "bluetooth";
-  software = ["bluetuith"];
 
   nixos = _: {
     hardware.bluetooth.enable = true;

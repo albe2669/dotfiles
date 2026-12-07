@@ -1,9 +1,6 @@
 {
   category = "Programming languages";
   name = "graphql";
-  software = [
-    "graphql-language-service-cli"
-  ];
 
   homeManager = {pkgs-unstable, ...}: {
     home.packages = with pkgs-unstable; [

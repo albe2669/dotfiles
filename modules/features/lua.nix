@@ -1,10 +1,6 @@
 {
   category = "Programming languages";
   name = "lua";
-  software = [
-    "lua"
-    "lua-language-server"
-  ];
 
   homeManager = {pkgs-unstable, ...}: {
     home.packages = with pkgs-unstable; [

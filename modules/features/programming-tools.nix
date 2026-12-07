@@ -1,14 +1,6 @@
 _: {
   category = "Programming tools";
   name = "programming-tools";
-  software = [
-    "just"
-    "lefthook"
-    "openssl"
-    "pkg-config"
-    "opentofu"
-    "devenv"
-  ];
 
   homeManager = {
     pkgs,

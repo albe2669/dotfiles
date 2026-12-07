@@ -23,15 +23,94 @@
   features = builtins.concatLists (map resolve rawFeatures);
 
   byKey = key:
-    builtins.foldl' (acc: f:
-      if f ? ${key}
-      then acc // {${f.name} = f.${key};}
-      else acc) {}
-    features;
-
+    builtins.foldl' (
+      acc: f:
+        if f ? ${key}
+        then acc // {${f.name} = f.${key};}
+        else acc
+    ) {}
+    recordedFeatures;
   featureNixos = byKey "nixos";
   featureDarwin = byKey "darwin";
   featureHomeManager = byKey "homeManager";
+
+  # Extracts package derivations from a module body's package lists,
+  # unwrapping mkIf/mkMerge/mkOverride. Values that cannot be forced
+  # (config-dependent conditions at module-call time) are skipped; the
+  # static `software` list covers those features.
+  collectPackages = value: let
+    step = v:
+      if builtins.isList v
+      then builtins.concatLists (map collectPackages v)
+      else if v ? _type && v._type == "if"
+      then
+        (
+          let
+            c = builtins.tryEval v.condition;
+          in
+            if c.success && c.value
+            then collectPackages v.content
+            else []
+        )
+      else if v ? _type && v._type == "merge"
+      then builtins.concatLists (map collectPackages v.contents)
+      else if v ? _type && (v._type == "override" || v._type == "order")
+      then collectPackages v.content
+      else [v];
+    r = builtins.tryEval (step value);
+  in
+    if r.success
+    then r.value
+    else [];
+
+  # Wraps a feature module so its body records every package it installs
+  # into opts.software, mapped to the feature's category. Nothing is
+  # forced unless opts.software is read (host README generation only).
+  wrapModule = category: mod:
+    if builtins.isFunction mod
+    then lib.setFunctionArgs (args: wrapModule category (mod args)) (lib.functionArgs mod)
+    else let
+      extraction = builtins.tryEval (
+        map (p: p.pname or p.name) (
+          collectPackages (mod.home.packages or mod.environment.systemPackages or [])
+        )
+      );
+      recorded =
+        if extraction.success
+        then
+          builtins.listToAttrs (
+            map (n: {
+              name = n;
+              value = [category];
+            })
+            extraction.value
+          )
+        else {};
+    in
+      if mod ? config || mod ? options
+      then
+        mod
+        // {
+          config =
+            (mod.config or {})
+            // {
+              opts.software = recorded;
+            };
+        }
+      else mod // {opts.software = recorded;};
+
+  recordedFeatures =
+    map (
+      f:
+        if f ? showInReadme && !f.showInReadme
+        then f
+        else
+          f
+          // (lib.optionalAttrs (f ? nixos) {nixos = wrapModule f.category f.nixos;})
+          // (lib.optionalAttrs (f ? darwin) {darwin = wrapModule f.category f.darwin;})
+          // (lib.optionalAttrs (f ? homeManager) {homeManager = wrapModule f.category f.homeManager;})
+    )
+    features;
 
   autoCombined =
     builtins.foldl' (
@@ -72,19 +151,12 @@
             else auto;
         }
     ) {}
-    features;
+    recordedFeatures;
 
-  # Each feature declares its category. If software is provided, those
-  # package names map to the feature's category. If software is omitted,
-  # the feature name itself maps to the category. showInReadme = false
-  # excludes the feature entirely from the category mapping.
-  categories = [
-    "Tools"
-    "Software"
-    "System software"
-    "Programming languages"
-    "Programming tools"
-  ];
+  # Static escape hatch for packages a feature installs indirectly and
+  # cannot be auto-recorded. If software is omitted, the feature name
+  # itself maps to the category. showInReadme = false excludes the
+  # feature entirely from the category mapping.
   software =
     builtins.foldl' (
       acc: f:
@@ -102,7 +174,15 @@
           acc
           pkgs
     ) {}
-    features;
+    recordedFeatures;
+
+  categories = [
+    "Tools"
+    "Software"
+    "System software"
+    "Programming languages"
+    "Programming tools"
+  ];
 in {
   options.flake.modules = lib.mkOption {
     type = lib.types.attrsOf (lib.types.attrsOf lib.types.deferredModule);

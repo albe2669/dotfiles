@@ -24,17 +24,6 @@ let
 in {
   category = "System software";
   name = "fonts";
-  software = [
-    "noto-fonts"
-    "noto-fonts-cjk-sans"
-    "noto-fonts-color-emoji"
-    "nerd-fonts.fira-code"
-    "nerd-fonts.iosevka"
-    "nerd-fonts.iosevka-term"
-    "nerd-fonts.jetbrains-mono"
-    "material-design-icons"
-    "font-awesome"
-  ];
 
   nixos = {pkgs, ...}: let
     fontConfig = fontPackages {inherit pkgs;};

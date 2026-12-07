@@ -1,7 +1,6 @@
 {
   category = "Tools";
   name = "wtf";
-  software = ["wtfutil"];
 
   homeManager = {
     pkgs-unstable,

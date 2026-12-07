@@ -1,7 +1,6 @@
 {
   category = "System software";
   name = "network";
-  software = ["speedtest-cli" "bandwhich" "wirelesstools"];
 
   nixos = {pkgs, ...}: {
     environment.systemPackages = with pkgs; [

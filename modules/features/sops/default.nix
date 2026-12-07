@@ -1,7 +1,6 @@
 {
   category = "System software";
   name = "sops";
-  software = ["sops" "age"];
 
   nixos = {
     config,

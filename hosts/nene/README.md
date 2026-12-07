@@ -4,11 +4,17 @@
 
 | Name | Version | Log location | Config location |
 |------|---------|--------------|-----------------|
+| Image-ExifTool | 13.60 | — | — |
+| async-prompt | 1.3.0 | — | — |
+| atuin | 18.24.8 | — | — |
+| az-with-ssh-extension | unknown | — | — |
 | bandwhich | 0.23.1 | — | — |
+| bass | 1.0-unstable-2023-12-17 | — | — |
 | bat | 0.27.0 | — | — |
 | bfg-repo-cleaner | 1.15.0 | — | — |
 | bottom | 0.15.0 | — | — |
 | bruno-cli | 4.4.0 | — | — |
+| bruno-stable-identity | 4.4.0 | — | — |
 | bun | 1.4.4 | — | — |
 | ccstatusline | 2.2.19 | — | — |
 | commitizen | 4.19.4 | — | — |
@@ -17,8 +23,10 @@
 | eza | 0.23.5 | — | — |
 | fd | 10.5.2 | — | — |
 | fish | 4.7.1 | — | $XDG_CONFIG_HOME/fish, ~/.config/fish |
+| fzf | 0.75.0 | — | — |
 | gh | 2.106.0 | — | — |
 | gh-dash | 4.26.3 | — | — |
+| git | 2.54.0 | — | — |
 | gnumake | 4.4.1 | — | — |
 | gnutar | 1.35 | — | — |
 | hyperfine | 2.0.0 | — | — |
@@ -29,11 +37,12 @@
 | kustomize | 5.8.3 | — | — |
 | lazydocker | 0.25.2 | — | $XDG_CONFIG_HOME/lazydocker, ~/.config/lazydocker |
 | lazygit | 0.66.3 | — | $XDG_CONFIG_HOME/lazygit, ~/.config/lazygit |
+| linear-stable-identity | 1.32.8 | — | — |
 | mediainfo | 26.10 | — | — |
 | nix-output-monitor | 2.2.0 | — | — |
-| poppler-utils | 26.11.0 | — | — |
 | pre-commit | 4.7.0 | — | — |
 | procs | 0.14.12 | — | — |
+| puffer | 1.1.0 | — | — |
 | ripdrag | 0.4.13 | — | — |
 | ripgrep | 16.0.0 | — | — |
 | slack | 4.53.287 | — | — |
@@ -42,6 +51,7 @@
 | unzip | 6.0 | — | — |
 | witr | 0.3.4 | — | — |
 | wtfutil | 0.51.1 | — | — |
+| yazi | 26.9.1 | — | — |
 | zellij | 0.46.0 | — | — |
 | zoxide | 0.10.0 | — | — |
 
@@ -49,6 +59,7 @@
 
 | Name | Version | Log location | Config location |
 |------|---------|--------------|-----------------|
+| goland-with-plugins-stable-identity | 2026.3.0.1 | — | — |
 | sioyek | 2.0.0-unstable-2026-11-04 | — | $XDG_CONFIG_HOME/sioyek, ~/.config/sioyek |
 | spotify | 1.2.98.301 | — | — |
 | vscode | 1.148.0 | — | — |
@@ -62,7 +73,6 @@
 | docker | 29.9.3 | — | — |
 | docker-compose | 5.6.1 | — | — |
 | docker-credential-helpers | 0.9.7 | — | — |
-| git | 2.54.0 | — | — |
 | neovim | 0.12.4 | — | — |
 | omniwm | 0.8.0 | — | — |
 | sops | 3.13.3 | — | — |
@@ -73,9 +83,12 @@
 
 | Name | Version | Log location | Config location |
 |------|---------|--------------|-----------------|
+| poppler-utils | 26.11.0 | — | — |
+| python3-3.14.10-env | unknown | — | — |
 | ruff | 0.17.4 | — | — |
 | ty | 0.0.110 | — | — |
 | uv | 0.13.10 | — | — |
+| virtualenv | 21.14.12 | — | — |
 
 ### Programming tools
 
@@ -85,41 +98,28 @@
 | just | 1.59.0 | — | — |
 | lefthook | 2.2.3 | — | — |
 | openssl | 3.5.9 | — | — |
+| pkg-config-wrapper | 0.29.2 | — | — |
 
 ### Uncategorised
 
 | Name | Version | Log location | Config location |
 |------|---------|--------------|-----------------|
-| Image-ExifTool | 13.60 | — | — |
-| async-prompt | 1.3.0 | — | — |
-| atuin | 18.24.8 | — | — |
-| az-with-ssh-extension | unknown | — | — |
 | bash-interactive | 5.3p9 | — | — |
-| bass | 1.0-unstable-2023-12-17 | — | — |
-| bruno-stable-identity | 4.4.0 | — | — |
 | claude-code | 2.1.334 | — | — |
 | darwin-option | unknown | — | — |
 | darwin-rebuild | unknown | — | — |
 | darwin-uninstaller | unknown | — | — |
 | darwin-version | unknown | — | — |
-| fzf | 0.75.0 | — | — |
 | git-lfs | 3.8.1 | — | — |
-| goland-with-plugins-stable-identity | 2026.3.0.1 | — | — |
 | hm-session-vars.fish | unknown | — | — |
 | hm-session-vars.sh | unknown | — | — |
 | home-configuration-reference-manpage | unknown | — | — |
 | kitty-stable-identity | 0.51.1 | — | — |
-| linear-stable-identity | 1.32.8 | — | — |
 | lix | 2.94.3 | — | — |
 | nerd-fonts-iosevka | 3.4.0+33.2.1 | — | — |
 | nix-index | 0.1.11 | — | — |
 | nix-info | unknown | — | — |
 | nix-zsh-completions | 0.5.1-unstable-2025-12-12 | — | — |
 | nixvim | unknown | — | — |
-| pkg-config-wrapper | 0.29.2 | — | — |
-| puffer | 1.1.0 | — | — |
-| python3-3.14.10-env | unknown | — | — |
 | texinfo-interactive | 7.2 | — | — |
-| virtualenv | 21.14.12 | — | — |
-| yazi | 26.9.1 | — | — |
 | zsh | 5.9.1 | — | — |

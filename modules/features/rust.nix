@@ -1,16 +1,6 @@
 {
   category = "Programming languages";
   name = "rust";
-  software = [
-    "cargo"
-    "rustc"
-    "rustfmt"
-    "clippy"
-    "rust-analyzer"
-    "delve"
-    "gdb"
-    "kache"
-  ];
 
   homeManager = {
     pkgs-unstable,

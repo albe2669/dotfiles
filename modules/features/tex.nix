@@ -1,7 +1,6 @@
 {
   category = "Programming languages";
   name = "tex";
-  software = ["texlab"];
 
   homeManager = {pkgs-unstable, ...}: let
     tex = pkgs-unstable.texlive.combine {

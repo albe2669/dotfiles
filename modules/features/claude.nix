@@ -1,7 +1,6 @@
 {config, ...}: {
   category = "Tools";
   name = "claude";
-  software = ["bun" "libnotify"];
 
   homeManager = {
     lib,

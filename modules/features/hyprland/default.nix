@@ -7,7 +7,6 @@
 in {
   category = "System software";
   name = "hyprland";
-  software = ["libnotify"];
 
   nixos = {
     pkgs,

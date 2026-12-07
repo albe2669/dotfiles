@@ -1,11 +1,6 @@
 {
   category = "Programming languages";
   name = "go";
-  software = [
-    "go"
-    "golangci-lint"
-    "gopls"
-  ];
 
   homeManager = {pkgs-unstable, ...}: let
     go_pkg = pkgs-unstable.go_1_27;

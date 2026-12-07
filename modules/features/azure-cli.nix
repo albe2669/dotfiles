@@ -1,10 +1,6 @@
 {
   category = "Tools";
   name = "azure-cli";
-  software = [
-    "azure-cli"
-    "kubelogin"
-  ];
 
   homeManager = {pkgs-unstable, ...}: let
     ssh = pkgs-unstable.azure-cli-extensions.ssh;

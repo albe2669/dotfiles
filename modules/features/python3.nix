@@ -1,13 +1,6 @@
 {
   category = "Programming languages";
   name = "python3";
-  software = [
-    "uv"
-    "poppler-utils"
-    "python3"
-    "ty"
-    "ruff"
-  ];
 
   homeManager = {pkgs-unstable, ...}: let
     python-packages = ps:

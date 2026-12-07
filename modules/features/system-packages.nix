@@ -1,12 +1,6 @@
 {
   category = "System software";
   name = "system-packages";
-  software = [
-    "neovim"
-    "wget"
-    "curl"
-    "git"
-  ];
 
   nixos = {pkgs, ...}: {
     environment.systemPackages = with pkgs; [

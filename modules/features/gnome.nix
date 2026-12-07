@@ -1,7 +1,6 @@
 {
   category = "Software";
   name = "gnome";
-  software = ["dconf-editor" "gnome-tweaks"];
 
   homeManager = {
     config,

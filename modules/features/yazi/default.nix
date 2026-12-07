@@ -1,14 +1,6 @@
 {
   category = "Tools";
   name = "yazi";
-  software = [
-    "exiftool"
-    "mediainfo"
-    "poppler-utils"
-    "ueberzugpp"
-    "ripdrag"
-    "wl-clipboard"
-  ];
 
   homeManager = {
     pkgs-unstable,

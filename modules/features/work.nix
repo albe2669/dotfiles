@@ -1,11 +1,6 @@
 {
   category = "Tools";
   name = "work";
-  software = [
-    "bruno"
-    "bruno-cli"
-    "slack"
-  ];
   homeManager = {
     config,
     lib,

@@ -1,9 +1,6 @@
 {
   category = "Programming languages";
   name = "advent-of-code";
-  software = [
-    "aoc-cli"
-  ];
 
   homeManager = {
     config,

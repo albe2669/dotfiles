@@ -1,7 +1,6 @@
 {
   category = "Programming languages";
   name = "javascript";
-  software = ["nodejs_22"];
 
   homeManager = {
     pkgs,

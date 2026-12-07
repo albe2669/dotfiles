@@ -1,11 +1,6 @@
 {config, ...}: {
   category = "Software";
   name = "programs";
-  software = [
-    "discord"
-    "vlc"
-    "google-chrome"
-  ];
 
   nixos = _: {
     programs.ssh.startAgent = false;

@@ -1,7 +1,6 @@
 {
   category = "Programming languages";
   name = "php";
-  software = ["php83" "composer"];
 
   homeManager = {pkgs, ...}: {
     home.packages = let

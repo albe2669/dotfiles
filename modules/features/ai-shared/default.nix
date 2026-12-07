@@ -1,10 +1,6 @@
 {
   category = "Tools";
   name = "ai";
-  software = [
-    "openspec"
-    "openspecui"
-  ];
 
   homeManager = {
     inputs,

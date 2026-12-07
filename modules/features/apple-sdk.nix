@@ -3,9 +3,6 @@
 in {
   category = "Programming languages";
   name = "apple-sdk";
-  software = [
-    "apple-sdk"
-  ];
 
   homeManager = {
     pkgs,

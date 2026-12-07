@@ -1,7 +1,6 @@
 {inputs, ...}: {
   category = "Tools";
   name = "k8";
-  software = ["kubectl" "kind" "kustomize" "sofka"];
 
   homeManager = {
     pkgs-unstable,

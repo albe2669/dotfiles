@@ -1,10 +1,6 @@
 {
   category = "Programming languages";
   name = "v";
-  software = [
-    "v"
-    "v-analyzer"
-  ];
 
   homeManager = {
     lib,
