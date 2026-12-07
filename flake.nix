@@ -49,11 +49,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    nixgl = {
-      url = "github:nix-community/nixGL";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
-
     zen-browser = {
       url = "github:0xc000022070/zen-browser-flake";
       # Do NOT make home-manager follow ours until ours has the `storeId` option.
@@ -109,11 +104,6 @@
     git-widget = {
       url = "github:albe2669/git-widget";
       # url = "path:../git-widget";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
-
-    ccusage = {
-      url = "github:ryoppippi/ccusage";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
 
