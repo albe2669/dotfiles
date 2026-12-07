@@ -1,1 +1,0 @@
-{callPackage, ...}: callPackage ./package.nix {}
