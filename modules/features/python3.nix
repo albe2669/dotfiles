@@ -5,7 +5,7 @@
     "uv"
     "poppler-utils"
     "python3"
-    "basedpyright"
+    "ty"
     "ruff"
   ];
 
@@ -30,7 +30,7 @@
     home.packages = with pkgs-unstable; [
       uv
       poppler-utils
-      basedpyright
+      ty
       ruff
       virtualenv
       ((python3.withPackages python-packages).override (_args: {
@@ -40,7 +40,7 @@
 
     opts = {
       editor.lsp.servers = {
-        basedpyright.enable = true;
+        ty.enable = true;
         ruff.enable = true;
       };
       tsGrammars = [

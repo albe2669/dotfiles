@@ -73,8 +73,8 @@
 
 | Name | Version | Log location | Config location |
 |------|---------|--------------|-----------------|
-| basedpyright | 1.40.2 | — | — |
 | ruff | 0.17.4 | — | — |
+| ty | 0.0.110 | — | — |
 | uv | 0.13.10 | — | — |
 
 ### Programming tools
