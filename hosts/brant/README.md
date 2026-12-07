@@ -17,7 +17,7 @@
 | bruno-stable-identity | 4.4.0 | — | — |
 | bun | 1.4.4 | — | — |
 | ccstatusline | 2.2.19 | — | — |
-| ccusage | 20.0.45 | — | — |
+| ccusage | 20.1.2 | — | — |
 | codegraph | 1.6.7 | — | — |
 | commitizen | 4.19.4 | — | — |
 | delta | 0.23.0 | — | — |
@@ -46,8 +46,8 @@
 | mediainfo | 26.10 | — | — |
 | nix-output-monitor | 2.2.0 | — | — |
 | omp-wrapped | unknown | — | — |
-| opencode2 | 2.4.3 | — | — |
-| openspec | 2.2.0 | — | — |
+| opencode2 | 2.4.5 | — | — |
+| openspec | 2.3.0 | — | — |
 | openspecui | 17.0.0 | — | — |
 | pre-commit | 4.7.0 | — | — |
 | preflight | unknown | — | $XDG_CONFIG_HOME/raycast/extensions/preflight, ~/.config/raycast/extensions/preflight |
@@ -57,7 +57,7 @@
 | ripgrep | 16.0.0 | — | — |
 | rtk | 1.2.1 | — | — |
 | slack | 4.53.287 | — | — |
-| sofka | 0.41.0 | — | — |
+| sofka | 0.42.1 | — | — |
 | ueberzugpp | 2.9.11 | — | — |
 | unzip | 6.0 | — | — |
 | witr | 0.3.4 | — | — |
@@ -103,7 +103,7 @@
 | go | 1.27.4 | — | — |
 | golangci-lint | 2.14.0 | — | — |
 | gopls | 0.24.0 | — | — |
-| kache | 2.4.0 | — | — |
+| kache | 2.5.1 | — | — |
 | kotlin | 2.4.21 | — | — |
 | kotlin-lsp | 271.2085.0 | — | — |
 | ktlint | 1.8.0 | — | — |
@@ -144,7 +144,7 @@
 | Name | Version | Log location | Config location |
 |------|---------|--------------|-----------------|
 | bash-interactive | 5.3p9 | — | — |
-| claude-code | 2.1.334 | — | — |
+| claude-code | 2.1.337 | — | — |
 | darwin-option | unknown | — | — |
 | darwin-rebuild | unknown | — | — |
 | darwin-uninstaller | unknown | — | — |

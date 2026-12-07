@@ -46,7 +46,7 @@
 | ripdrag | 0.4.13 | — | — |
 | ripgrep | 16.0.0 | — | — |
 | slack | 4.53.287 | — | — |
-| sofka | 0.41.0 | — | — |
+| sofka | 0.42.1 | — | — |
 | ueberzugpp | 2.9.11 | — | — |
 | unzip | 6.0 | — | — |
 | witr | 0.3.4 | — | — |
@@ -105,7 +105,7 @@
 | Name | Version | Log location | Config location |
 |------|---------|--------------|-----------------|
 | bash-interactive | 5.3p9 | — | — |
-| claude-code | 2.1.334 | — | — |
+| claude-code | 2.1.337 | — | — |
 | darwin-option | unknown | — | — |
 | darwin-rebuild | unknown | — | — |
 | darwin-uninstaller | unknown | — | — |
