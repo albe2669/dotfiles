@@ -10,6 +10,7 @@
   }: {
     home.packages = with pkgs-unstable; [
       kubectl
+      kubelogin-oidc
       kind
       kustomize
       inputs.sofka.packages.${system}.sofka

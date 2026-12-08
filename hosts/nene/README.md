@@ -33,7 +33,7 @@
 | jq | 1.8.2 | — | — |
 | kind | 0.33.0 | — | — |
 | kubectl | 1.37.2 | — | — |
-| kubelogin | 0.2.22 | — | — |
+| kubelogin | 1.36.5 | — | — |
 | kustomize | 5.8.3 | — | — |
 | lazydocker | 0.25.2 | — | $XDG_CONFIG_HOME/lazydocker, ~/.config/lazydocker |
 | lazygit | 0.66.3 | — | $XDG_CONFIG_HOME/lazygit, ~/.config/lazygit |
