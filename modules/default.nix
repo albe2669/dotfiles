@@ -86,18 +86,23 @@
             extraction.value
           )
         else {};
+      withSoftware = body:
+        body
+        // {
+          opts =
+            (body.opts or {})
+            // {
+              software = recorded;
+            };
+        };
     in
       if mod ? config || mod ? options
       then
         mod
         // {
-          config =
-            (mod.config or {})
-            // {
-              opts.software = recorded;
-            };
+          config = withSoftware (mod.config or {});
         }
-      else mod // {opts.software = recorded;};
+      else withSoftware mod;
 
   recordedFeatures =
     map (
